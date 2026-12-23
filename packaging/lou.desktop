@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lou
+Comment=Reproductor musical
+Exec=lou
+Icon=lou
+Terminal=false
+Categories=AudioVideo;Audio;Player;

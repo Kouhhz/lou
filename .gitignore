@@ -1,0 +1,8 @@
+/build*/
+/.cache/
+CMakeUserPresets.json
+*.user
+apps/android/.gradle/
+apps/android/build/
+apps/android/local.properties
+apps/android/libs/*.aar
