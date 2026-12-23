@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "app.lou.music-debug-4:/drawable-nodpi_art_gaming.jpg.flat",
+        "source": "app.lou.music-android-5:/drawable-nodpi/art_gaming.jpg"
+    },
+    {
+        "merged": "app.lou.music-debug-4:/drawable-nodpi_art_favoritas.jpg.flat",
+        "source": "app.lou.music-android-5:/drawable-nodpi/art_favoritas.jpg"
+    },
+    {
+        "merged": "app.lou.music-debug-4:/drawable-nodpi_art_after_dark.jpg.flat",
+        "source": "app.lou.music-android-5:/drawable-nodpi/art_after_dark.jpg"
+    },
+    {
+        "merged": "app.lou.music-debug-4:/drawable-nodpi_art_rap.jpg.flat",
+        "source": "app.lou.music-android-5:/drawable-nodpi/art_rap.jpg"
+    },
+    {
+        "merged": "app.lou.music-debug-4:/drawable-nodpi_art_mejores.jpg.flat",
+        "source": "app.lou.music-android-5:/drawable-nodpi/art_mejores.jpg"
+    },
+    {
+        "merged": "app.lou.music-debug-4:/drawable-nodpi_art_chill.jpg.flat",
+        "source": "app.lou.music-android-5:/drawable-nodpi/art_chill.jpg"
+    },
+    {
+        "merged": "/home/pawi/.gradle/daemon/8.11.1/app.lou.music-debug-4:/drawable-nodpi_lou.png.flat",
+        "source": "/home/pawi/.gradle/daemon/8.11.1/app.lou.music-android-5:/drawable-nodpi/lou.png"
+    }
+]

@@ -1,0 +1,4 @@
+/usr/bin/lou
+/usr/share/applications/lou.desktop
+/usr/share/icons/hicolor/256x256/apps/lou.png
+/usr/share/icons/hicolor/512x512/apps/lou.png

@@ -1,0 +1,9 @@
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/WaveArt.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/Track.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/Artwork.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/DiscordBridge.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/PlaybackService.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/GlyphView.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/Library.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/MainActivity.java
+/home/pawi/Documentos/lourepro/lou/apps/android/src/app/lou/music/WordmarkView.java

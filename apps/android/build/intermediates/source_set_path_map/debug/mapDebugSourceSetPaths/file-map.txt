@@ -1,0 +1,7 @@
+app.lou.music-pngs-0 /home/pawi/Documentos/lourepro/lou/apps/android/build/generated/res/pngs/debug
+app.lou.music-resValues-1 /home/pawi/Documentos/lourepro/lou/apps/android/build/generated/res/resValues/debug
+app.lou.music-packageDebugResources-2 /home/pawi/Documentos/lourepro/lou/apps/android/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+app.lou.music-packageDebugResources-3 /home/pawi/Documentos/lourepro/lou/apps/android/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+app.lou.music-debug-4 /home/pawi/Documentos/lourepro/lou/apps/android/build/intermediates/merged_res/debug/mergeDebugResources
+app.lou.music-android-5 /home/pawi/Documentos/lourepro/lou/apps/android/res
+app.lou.music-debug-6 /home/pawi/Documentos/lourepro/lou/apps/android/src/debug/res

@@ -1,0 +1,8 @@
+app.lou.music:drawable/art_favoritas = 0x7f010002
+app.lou.music:drawable/art_mejores = 0x7f010004
+app.lou.music:drawable/lou = 0x7f010006
+app.lou.music:drawable/art_chill = 0x7f010001
+app.lou.music:style/LouTheme = 0x7f020000
+app.lou.music:drawable/art_gaming = 0x7f010003
+app.lou.music:drawable/art_rap = 0x7f010005
+app.lou.music:drawable/art_after_dark = 0x7f010000

@@ -1,0 +1,10 @@
+Architecture: amd64
+Depends: libqt6sql6-sqlite, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-dialogs, qml6-module-qtquick-templates, qml6-module-qt-labs-folderlistmodel, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qt6-svg-plugins, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6sql6 (>= 6.1.2), libstdc++6 (>= 12), libtag2 (>= 2.0)
+Description: Reproductor musical Lou
+Maintainer: Lou Music
+Package: lou-music
+Priority: optional
+Recommends: yt-dlp, ffmpeg, nodejs
+Section: devel
+Version: 0.1.0
+Installed-Size: 9345

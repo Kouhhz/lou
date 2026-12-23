@@ -1,0 +1,7 @@
+#Wed Dec 23 00:14:27 BOT 2026
+base.0=/home/pawi/Documentos/lourepro/lou/apps/android/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.1=/home/pawi/Documentos/lourepro/lou/apps/android/build/intermediates/dex/debug/mergeProjectDexDebug/2/classes.dex
+path.0=0/classes.dex
+path.1=2/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

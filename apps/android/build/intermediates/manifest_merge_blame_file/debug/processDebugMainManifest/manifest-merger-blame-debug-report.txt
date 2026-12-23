@@ -1,0 +1,78 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="app.lou.music"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:2:5-67
+11-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:2:22-64
+12    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+12-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:3:5-75
+12-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:3:22-72
+13    <uses-permission
+13-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:4:5-107
+14        android:name="android.permission.READ_EXTERNAL_STORAGE"
+14-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:4:22-77
+15        android:maxSdkVersion="32" />
+15-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:4:78-104
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:5:5-77
+16-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:5:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+17-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:6:5-92
+17-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:6:22-89
+18    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+18-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:7:5-77
+18-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:7:22-74
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:8:5-68
+19-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:8:22-65
+20
+21    <application
+21-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:9:5-17:19
+22        android:allowBackup="false"
+22-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:9:105-132
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:icon="@drawable/lou"
+25-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:9:44-72
+26        android:label="Lou Music"
+26-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:9:18-43
+27        android:theme="@style/LouTheme" >
+27-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:9:73-104
+28        <activity
+28-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:10:9-15:20
+29            android:name="app.lou.music.MainActivity"
+29-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:10:19-47
+30            android:exported="true"
+30-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:10:48-71
+31            android:windowSoftInputMode="adjustResize" >
+31-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:10:72-114
+32            <intent-filter>
+32-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:11:13-14:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:12:17-69
+33-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:12:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:13:17-77
+35-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:13:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <service
+39-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:16:9-123
+40            android:name="app.lou.music.PlaybackService"
+40-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:16:18-49
+41            android:exported="false"
+41-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:16:50-74
+42            android:foregroundServiceType="mediaPlayback" />
+42-->/home/pawi/Documentos/lourepro/lou/apps/android/AndroidManifest.xml:16:75-120
+43    </application>
+44
+45</manifest>

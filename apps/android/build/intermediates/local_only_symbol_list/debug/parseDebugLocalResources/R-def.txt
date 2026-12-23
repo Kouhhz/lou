@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+drawable art_after_dark
+drawable art_chill
+drawable art_favoritas
+drawable art_gaming
+drawable art_mejores
+drawable art_rap
+drawable lou
+style LouTheme

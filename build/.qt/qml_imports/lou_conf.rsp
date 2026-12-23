@@ -1,0 +1,11 @@
+-rootPath
+/home/pawi/Documentos/lourepro/lou
+-cmake-output
+-output-file
+/home/pawi/Documentos/lourepro/lou/build/.qt/qml_imports/lou_conf.cmake
+-importPath
+/home/pawi/Documentos/lourepro/lou/build
+-importPath
+/usr/lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/pawi/Documentos/lourepro/lou/build/.qt/rcc/lou_ui.qrc
